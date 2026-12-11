@@ -1,0 +1,6 @@
+{
+  "name": "Library API v2 Workbench",
+  "description": "Level 2 Spring Boot Web REST API controller for a Library Management System with interactive API explorer, validation testing, and source documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
